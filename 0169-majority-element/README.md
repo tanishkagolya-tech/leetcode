@@ -21,5 +21,18 @@ Return the number whose frequency exceeds n // 2.
 - Time: O(n) average
 - Space: O(n)
 
+
+**##optimize solution**
+## Approach
+Use the Boyer–Moore Voting Algorithm to maintain a
+candidate and a vote count. Matching values increase
+the count, while different values decrease it. When
+the count reaches zero, select a new candidate.
+
+## Complexity
+- Time: O(n)
+- Space: O(1)
+
+
 ## Solution
 [Python Code](./solution.py)
